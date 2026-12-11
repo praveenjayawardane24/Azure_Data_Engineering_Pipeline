@@ -8,11 +8,9 @@ The implementation follows a Medallion-inspired workflow, organizing data into B
 
 
 
-\## Architecture Diagram
+## Architecture Diagram
 
-
-
-!\[Azure Data Engineering Architecture](./architecture/azure\_data\_engineering\_architecture.png)
+![Azure Data Engineering Architecture](./architecture/azure_data_engineering_architecture.png)
 
 
 
